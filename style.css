@@ -4,7 +4,7 @@ Theme URI: https://fastsource.local
 Author: Fastsource
 Author URI: https://fastsource.local
 Description: A minimalist custom theme for Fastsource
-Version: 1.0.0
+Version: 1.0.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: fastsource
@@ -13,6 +13,8 @@ Domain Path: /languages
 Requires at least: 5.0
 Tested up to: 6.4
 Requires PHP: 7.4
+
+/* TEST: Updated version to 1.0.1 - testing GitHub sync */
 */
 
 :root {
